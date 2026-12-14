@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128531196791623680",
+        "3_2128531196791619584"
+      ]
+    },
+    "author_id": "2061329105266831360",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Wellness & Health",
+          "id": "903303816698671104",
+          "name": "Wellness and health"
+        }
+      }
+    ],
+    "conversation_id": "2128531227783344187",
+    "created_at": "2026-12-03T16:46:05.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T17:46:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128531227783344187"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/aYaIvVWuI5",
+          "end": 88,
+          "expanded_url": "https://x.com/yangion73/status/2128531227783344187/photo/1",
+          "media_key": "3_2128531196791623680",
+          "start": 65,
+          "url": "https://t.co/aYaIvVWuI5"
+        },
+        {
+          "display_url": "pic.x.com/aYaIvVWuI5",
+          "end": 88,
+          "expanded_url": "https://x.com/yangion73/status/2128531227783344187/photo/2",
+          "media_key": "3_2128531196791619584",
+          "start": 65,
+          "url": "https://t.co/aYaIvVWuI5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128531227783344187",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128531196791623680"
+      },
+      {
+        "media_key": "3_2128531196791619584"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "好的，我连学校也回不去了，等死吧学校不用我，家里不给钱（干活了也不给），想去外面工作结果都要查身份证，健康证\n呜呜呜😭，怎么办唔 https://t.co/aYaIvVWuI5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1411,
+        "media_key": "3_2128531196791623680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYoP2JYaEAAEOtR.jpg",
+        "width": 1023
+      },
+      {
+        "height": 1308,
+        "media_key": "3_2128531196791619584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYoP2JYaAAA4a8y.jpg",
+        "width": 859
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128531196791623680",
+            "3_2128531196791619584"
+          ]
+        },
+        "author_id": "2061329105266831360",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2128531227783344187",
+        "created_at": "2026-12-03T16:46:05.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T17:46:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128531227783344187"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aYaIvVWuI5",
+              "end": 88,
+              "expanded_url": "https://x.com/yangion73/status/2128531227783344187/photo/1",
+              "media_key": "3_2128531196791623680",
+              "start": 65,
+              "url": "https://t.co/aYaIvVWuI5"
+            },
+            {
+              "display_url": "pic.x.com/aYaIvVWuI5",
+              "end": 88,
+              "expanded_url": "https://x.com/yangion73/status/2128531227783344187/photo/2",
+              "media_key": "3_2128531196791619584",
+              "start": 65,
+              "url": "https://t.co/aYaIvVWuI5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128531227783344187",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128531196791623680"
+          },
+          {
+            "media_key": "3_2128531196791619584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好的，我连学校也回不去了，等死吧学校不用我，家里不给钱（干活了也不给），想去外面工作结果都要查身份证，健康证\n呜呜呜😭，怎么办唔 https://t.co/aYaIvVWuI5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-01T06:09:24.000Z",
+        "description": "MTF 🏳️‍⚧️ | HRT 🍥2026.4.13 \n无证含糖\n出厂日期 2011.5.17 \n|家长党？(存疑) | 休学中 |\n| od💊 | 戒割中 | 双向 | 重焦 | 社恐 |\n回 fo 可私信\n永远的老婆，姐姐，妈妈🥰：@mOS0klZMbk63970",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 134,
+                "start": 118,
+                "username": "mOS0klZMbk63970"
+              }
+            ]
+          }
+        },
+        "id": "2061329105266831360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128531227783344187",
+        "name": "溯音 🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061329105266831360/1780385073",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063942814141214720/JsJbUJSH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 628,
+          "following_count": 350,
+          "like_count": 382,
+          "listed_count": 0,
+          "media_count": 94,
+          "tweet_count": 587
+        },
+        "url": "",
+        "username": "yangion73",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

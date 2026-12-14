@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2061329105266831360",
+    "conversation_id": "2121208655802716283",
+    "created_at": "2026-11-14T06:00:33.000Z",
+    "display_text_range": [
+      30,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T07:00:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121483405313683633"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1603232668744761345",
+          "start": 0,
+          "username": "orugannokasa"
+        },
+        {
+          "end": 29,
+          "id": "1685020816369659904",
+          "start": 14,
+          "username": "soulmate078078"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121483405313683633",
+    "in_reply_to_user_id": "1603232668744761345",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121447787120525625",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@orugannokasa @soulmate078078 是的，800 挂号费加 800 药钱还给我骂一顿🥲，证也不给开"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2061329105266831360",
+        "conversation_id": "2121208655802716283",
+        "created_at": "2026-11-14T06:00:33.000Z",
+        "display_text_range": [
+          30,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T07:00:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121483405313683633"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1603232668744761345",
+              "start": 0,
+              "username": "orugannokasa"
+            },
+            {
+              "end": 29,
+              "id": "1685020816369659904",
+              "start": 14,
+              "username": "soulmate078078"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121483405313683633",
+        "in_reply_to_user_id": "1603232668744761345",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121447787120525625",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@orugannokasa @soulmate078078 是的，800 挂号费加 800 药钱还给我骂一顿🥲，证也不给开"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1603232668744761345",
+        "conversation_id": "2121208655802716283",
+        "created_at": "2026-11-14T03:39:01.000Z",
+        "display_text_range": [
+          16,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T04:39:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121447787120525625"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1685020816369659904",
+              "start": 0,
+              "username": "soulmate078078"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121447787120525625",
+        "in_reply_to_user_id": "1685020816369659904",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 40,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121443669853003916",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@soulmate078078 不一定，至少不包括陆铮（"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-01T06:09:24.000Z",
+        "description": "MTF 🏳️‍⚧️ | HRT 🍥2026.4.13 \n无证含糖\n出厂日期 2011.5.17 \n|家长党？(存疑) | 休学中 |\n| od💊 | 戒割中 | 双向 | 重焦 | 社恐 |\n回 fo 可私信\n永远的老婆，姐姐，妈妈🥰：@mOS0klZMbk63970",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 134,
+                "start": 118,
+                "username": "mOS0klZMbk63970"
+              }
+            ]
+          }
+        },
+        "id": "2061329105266831360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121483405313683633",
+        "name": "溯音 🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061329105266831360/1780385073",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063942814141214720/JsJbUJSH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 563,
+          "following_count": 340,
+          "like_count": 345,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 548
+        },
+        "url": "",
+        "username": "yangion73",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-15T03:38:20.000Z",
+        "description": "一只mtf，INFP，缺爱，中度抑郁xyn，偶尔割手手，但不od\n大证含糖，身高体重保密喵～\n同类无门槛w ，互fo一定一定要踢我\n最爱的脑婆：@Luna__1314520\n永远的好妹妹 @MiaoJiang080923 @WuYueMeow\n坐标无锡（居住），淮安（上学）欢迎跨女贴贴\n（已有对象，顺直勿扰）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 72,
+                "username": "Luna__1314520"
+              },
+              {
+                "end": 110,
+                "start": 94,
+                "username": "MiaoJiang080923"
+              },
+              {
+                "end": 121,
+                "start": 111,
+                "username": "WuYueMeow"
+              }
+            ]
+          }
+        },
+        "id": "1603232668744761345",
+        "is_identity_verified": false,
+        "location": "苏南",
+        "most_recent_tweet_id": "2121447787120525625",
+        "name": "🍥オルガンの傘🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1603232668744761345/1740153923",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102152810150395904/W1G5FSYA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1416,
+          "following_count": 192,
+          "like_count": 5193,
+          "listed_count": 1,
+          "media_count": 130,
+          "tweet_count": 631
+        },
+        "url": "",
+        "username": "orugannokasa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T20:14:44.000Z",
+        "description": "HRT 200d+\n23岁大龄MTF\n为跨女发声/LGBTQ群体/☺️\n偶然发些反女拳/反反跨暴论\n不接受💊/🚬/🔪/搞抽象同类",
+        "id": "1685020816369659904",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121471960802840655",
+        "name": "神楽坂 汐瑶🏳️‍⚧🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1685020816369659904/1788806078",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097598276895948801/kRsYZHWl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 317,
+          "following_count": 190,
+          "like_count": 438,
+          "listed_count": 0,
+          "media_count": 221,
+          "tweet_count": 1992
+        },
+        "url": "",
+        "username": "soulmate078078",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

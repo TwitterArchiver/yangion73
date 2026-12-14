@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123942661530992641"
+      ]
+    },
+    "author_id": "2061329105266831360",
+    "conversation_id": "2123584328123007351",
+    "created_at": "2026-11-21T00:52:47.000Z",
+    "display_text_range": [
+      20,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T01:52:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123942669055557852"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1645507406510673920",
+          "start": 0,
+          "username": "yumengNya"
+        },
+        {
+          "end": 19,
+          "id": "2047433069116719104",
+          "start": 11,
+          "username": "N552AA8"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HO2Knc0gKM",
+          "end": 84,
+          "expanded_url": "https://x.com/yangion73/status/2123942669055557852/photo/1",
+          "media_key": "3_2123942661530992641",
+          "start": 61,
+          "url": "https://t.co/HO2Knc0gKM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123942669055557852",
+    "in_reply_to_user_id": "1645507406510673920",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123942661530992641"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123584328123007351",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yumengNya @N552AA8 右美托在网上就能买到，自己打就行了，而且不是兽药，就是静脉注射的时候可能有点危险 https://t.co/HO2Knc0gKM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123942661530992641",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXnCmPfaQAEZIKZ.jpg",
+        "width": 946
+      },
+      {
+        "height": 1707,
+        "media_key": "3_2123584308090937344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXh8rU5aoAAuAZC.jpg",
+        "width": 2560
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123942661530992641"
+          ]
+        },
+        "author_id": "2061329105266831360",
+        "conversation_id": "2123584328123007351",
+        "created_at": "2026-11-21T00:52:47.000Z",
+        "display_text_range": [
+          20,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T01:52:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123942669055557852"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1645507406510673920",
+              "start": 0,
+              "username": "yumengNya"
+            },
+            {
+              "end": 19,
+              "id": "2047433069116719104",
+              "start": 11,
+              "username": "N552AA8"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HO2Knc0gKM",
+              "end": 84,
+              "expanded_url": "https://x.com/yangion73/status/2123942669055557852/photo/1",
+              "media_key": "3_2123942661530992641",
+              "start": 61,
+              "url": "https://t.co/HO2Knc0gKM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123942669055557852",
+        "in_reply_to_user_id": "1645507406510673920",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123942661530992641"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123584328123007351",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yumengNya @N552AA8 右美托在网上就能买到，自己打就行了，而且不是兽药，就是静脉注射的时候可能有点危险 https://t.co/HO2Knc0gKM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123584308090937344"
+          ]
+        },
+        "author_id": "1645507406510673920",
+        "conversation_id": "2123584328123007351",
+        "created_at": "2026-11-20T01:08:52.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T02:08:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123584328123007351"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/znTWylPcRO",
+              "end": 142,
+              "expanded_url": "https://x.com/yumengNya/status/2123584328123007351/photo/1",
+              "media_key": "3_2123584308090937344",
+              "start": 119,
+              "url": "https://t.co/znTWylPcRO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123584328123007351",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123584308090937344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 558,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "FDA首次批准患者可自行在家使用的精神病药物\n\n2026年11月16日，Teva宣布，美国食品药品监督管理局（FDA）批准IGALMI（右美托咪定舌下膜）用于居家治疗成人精神分裂症、分裂情感性障碍，以及双相Ⅰ型或Ⅱ型障碍相关的急性激越。 https://t.co/znTWylPcRO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-01T06:09:24.000Z",
+        "description": "MTF 🏳️‍⚧️ | HRT 🍥2026.4.13 \n无证含糖\n出厂日期 2011.5.17 \n|家长党？(存疑) | 休学中 |\n| od💊 | 戒割中 | 双向 | 重焦 | 社恐 |\n回 fo 可私信\n永远的老婆，姐姐，妈妈🥰：@mOS0klZMbk63970",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 134,
+                "start": 118,
+                "username": "mOS0klZMbk63970"
+              }
+            ]
+          }
+        },
+        "id": "2061329105266831360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123942669055557852",
+        "name": "溯音 🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061329105266831360/1780385073",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063942814141214720/JsJbUJSH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 568,
+          "following_count": 340,
+          "like_count": 354,
+          "listed_count": 0,
+          "media_count": 89,
+          "tweet_count": 554
+        },
+        "url": "",
+        "username": "yangion73",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-10T19:22:06.000Z",
+        "description": "玩乐，性爱与嗑药。新精神活性物質（NPS）及藥物，神經保護試劑研究。精神分析創作。孤岛频道https://t.co/16DPiHEWxq",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/Guisland",
+                "end": 68,
+                "expanded_url": "http://t.me/Guisland",
+                "start": 45,
+                "url": "https://t.co/16DPiHEWxq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Hazardouschemi…",
+                "end": 23,
+                "expanded_url": "https://t.me/Hazardouschemicals",
+                "start": 0,
+                "url": "https://t.co/PeH6kAu7JD"
+              }
+            ]
+          }
+        },
+        "id": "1645507406510673920",
+        "is_identity_verified": false,
+        "location": "彼境之方",
+        "most_recent_tweet_id": "2123760409048121432",
+        "name": "Meng",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1645507406510673920/1794012319",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118867347339694080/jadY-cbU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 52,
+          "following_count": 191,
+          "like_count": 295,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 89
+        },
+        "url": "https://t.co/PeH6kAu7JD",
+        "username": "yumengNya",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-23T21:51:07.000Z",
+        "description": "08/mtx（f？/ENTP-T/ASD/C-PTSD/ADHD/双相混合性发作/BPD/重度焦虑/重度失眠/家长不稳定党/hrt：2024-8-25/ 小证：2024-12-15/坐标上海/oder💊/长在春风中，活在药效里！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "n552aa.github.io",
+                "end": 23,
+                "expanded_url": "http://n552aa.github.io",
+                "start": 0,
+                "url": "https://t.co/ugd1wwbKjr"
+              }
+            ]
+          }
+        },
+        "id": "2047433069116719104",
+        "is_identity_verified": false,
+        "location": "参宿四",
+        "most_recent_tweet_id": "2123835089800888582",
+        "name": "N552AA🍥🍜🍣🍕💊🍫（八代目）",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047433261555576832/tJJpmxLi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1125,
+          "following_count": 191,
+          "like_count": 633,
+          "listed_count": 2,
+          "media_count": 36,
+          "tweet_count": 325
+        },
+        "url": "https://t.co/ugd1wwbKjr",
+        "username": "N552AA8",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

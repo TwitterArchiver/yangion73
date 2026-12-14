@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2061329105266831360",
+    "conversation_id": "2124433424559788382",
+    "created_at": "2026-11-22T23:44:42.000Z",
+    "display_text_range": [
+      7,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T00:44:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124650308576182482"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2024068861134528512",
+          "start": 0,
+          "username": "1gdsb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124650308576182482",
+    "in_reply_to_user_id": "2024068861134528512",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124433424559788382",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@1gdsb 买了不会，吃出事了景就要上门"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2124433407778402304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuA7buasAAHehl.jpg",
+        "width": 946
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2061329105266831360",
+        "conversation_id": "2124433424559788382",
+        "created_at": "2026-11-22T23:44:42.000Z",
+        "display_text_range": [
+          7,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T00:44:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124650308576182482"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2024068861134528512",
+              "start": 0,
+              "username": "1gdsb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124650308576182482",
+        "in_reply_to_user_id": "2024068861134528512",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124433424559788382",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@1gdsb 买了不会，吃出事了景就要上门"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124433407778402304"
+          ]
+        },
+        "author_id": "2024068861134528512",
+        "conversation_id": "2124433424559788382",
+        "created_at": "2026-11-22T09:22:53.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T10:22:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124433424559788382"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WQiRUNbJoD",
+              "end": 38,
+              "expanded_url": "https://x.com/1gdsb/status/2124433424559788382/photo/1",
+              "media_key": "3_2124433407778402304",
+              "start": 15,
+              "url": "https://t.co/WQiRUNbJoD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124433424559788382",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124433407778402304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 705,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "感觉这个是买了晶哥就会上门的 https://t.co/WQiRUNbJoD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-01T06:09:24.000Z",
+        "description": "MTF 🏳️‍⚧️ | HRT 🍥2026.4.13 \n无证含糖\n出厂日期 2011.5.17 \n|家长党？(存疑) | 休学中 |\n| od💊 | 戒割中 | 双向 | 重焦 | 社恐 |\n回 fo 可私信\n永远的老婆，姐姐，妈妈🥰：@mOS0klZMbk63970",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 134,
+                "start": 118,
+                "username": "mOS0klZMbk63970"
+              }
+            ]
+          }
+        },
+        "id": "2061329105266831360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124650308576182482",
+        "name": "溯音 🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061329105266831360/1780385073",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063942814141214720/JsJbUJSH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 568,
+          "following_count": 339,
+          "like_count": 357,
+          "listed_count": 0,
+          "media_count": 89,
+          "tweet_count": 556
+        },
+        "url": "",
+        "username": "yangion73",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-18T10:30:04.000Z",
+        "description": "死人微活\n当雪崩的时候没有一片雪花是无辜的",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/cn_1gdsb1",
+                "end": 23,
+                "expanded_url": "http://ngl.link/cn_1gdsb1",
+                "start": 0,
+                "url": "https://t.co/nDeqjDhbvO"
+              }
+            ]
+          }
+        },
+        "id": "2024068861134528512",
+        "is_identity_verified": false,
+        "location": "地球上的某个角落",
+        "most_recent_tweet_id": "2124633599664366015",
+        "name": "moon",
+        "pinned_tweet_id": "2113963732497784990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024068861134528512/1781979992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124444619354316800/f91p1kyV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 712,
+          "following_count": 722,
+          "like_count": 8821,
+          "listed_count": 1,
+          "media_count": 974,
+          "tweet_count": 3648
+        },
+        "url": "https://t.co/nDeqjDhbvO",
+        "username": "1gdsb",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

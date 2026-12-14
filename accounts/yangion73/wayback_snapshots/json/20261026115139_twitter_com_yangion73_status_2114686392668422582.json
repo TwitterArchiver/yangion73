@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2061329105266831360",
+    "conversation_id": "2114617385684799590",
+    "created_at": "2026-10-26T11:51:39.000Z",
+    "display_text_range": [
+      16,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T12:51:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114686392668422582"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1971234326785425417",
+          "start": 0,
+          "username": "manbuzaisenlin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114686392668422582",
+    "in_reply_to_user_id": "1971234326785425417",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114617385684799590",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@manbuzaisenlin 三段一长选最长🤓"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2061329105266831360",
+        "conversation_id": "2114617385684799590",
+        "created_at": "2026-10-26T11:51:39.000Z",
+        "display_text_range": [
+          16,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T12:51:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114686392668422582"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1971234326785425417",
+              "start": 0,
+              "username": "manbuzaisenlin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114686392668422582",
+        "in_reply_to_user_id": "1971234326785425417",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114617385684799590",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@manbuzaisenlin 三段一长选最长🤓"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1971234326785425417",
+        "conversation_id": "2114617385684799590",
+        "created_at": "2026-10-26T07:17:27.000Z",
+        "display_text_range": [
+          0,
+          172
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T08:17:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114617385684799590"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114617385684799590",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "OD蛆随堂考试5 道 GABA 相关药对比题，做完发我批改。\n单选题\n1. 苯二氮䓬类药物的作用机制是？\nA. 直接开放 GABA-A 受体的氯通道\nB. 增加 GABA-A 受体氯通道开放的频率\nC. 激动 GABA-B 受体\nD. 抑制 GABA 再摄取\n\n2. 巴比妥类药物与苯二氮䓬相比，对氯通道的作用特点是？\nA. 增加开放频率\nB. 延长开放时间，高浓度可直接开放\nC. 阻断氯通道\nD. 无作用\n\n3. 氟马西尼的作用是？\nA. 苯二氮䓬受体拮抗剂\nB. 阿片受体拮抗剂\nC. GABA-B 激动剂\nD. 5-HT3 拮抗剂\n\n4. 以下哪些药物作用于 GABA-A 受体？\nA. 地西泮\nB. 唑吡坦\nC. 巴氯芬\nD. 苯巴比妥\n\n简答题\n5. 比较苯二氮䓬与巴氯芬在作用受体和临床用途上的区别。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1173,
+          "like_count": 24,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "OD蛆随堂考试5 道 GABA 相关药对比题，做完发我批改。\n单选题\n1. 苯二氮䓬类药物的作用机制是？\nA. 直接开放 GABA-A 受体的氯通道\nB. 增加 GABA-A 受体氯通道开放的频率\nC. 激动 GABA-B 受体\nD. 抑制 GABA 再摄取\n\n2. 巴比妥类药物与苯二氮䓬相比，对氯通道的作用特点是？\nA. 增加开放频率\nB."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-01T06:09:24.000Z",
+        "description": "MTF 🏳️‍⚧️ | HRT 🍥2026.4.13 \n无证含糖\n出厂日期 2011.5.17 \n|家长党？(存疑) | 休学中 |\n| od💊 | 戒割中 | 双向 | 重焦 | 社恐 |\n回 fo 可私信",
+        "id": "2061329105266831360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114686392668422582",
+        "name": "溯音 🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061329105266831360/1780385073",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063942814141214720/JsJbUJSH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 509,
+          "following_count": 320,
+          "like_count": 315,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 524
+        },
+        "url": "",
+        "username": "yangion73",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-25T15:24:35.000Z",
+        "description": "性别为普瑞巴林",
+        "id": "1971234326785425417",
+        "is_identity_verified": false,
+        "location": "🪦",
+        "most_recent_tweet_id": "2114682354635874536",
+        "name": "乱2.0",
+        "pinned_tweet_id": "2108496946705121330",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1971234326785425417/1759535646",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108813353292615680/b17pco7W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 171,
+          "following_count": 73,
+          "like_count": 676,
+          "listed_count": 0,
+          "media_count": 63,
+          "tweet_count": 426
+        },
+        "url": "",
+        "username": "manbuzaisenlin",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

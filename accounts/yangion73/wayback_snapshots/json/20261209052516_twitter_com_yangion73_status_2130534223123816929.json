@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2061329105266831360",
+    "conversation_id": "2129894309633917097",
+    "created_at": "2026-12-09T05:25:16.000Z",
+    "display_text_range": [
+      47,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T06:25:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130534223123816929"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1884639880954949632",
+          "start": 0,
+          "username": "ShuoLi83573"
+        },
+        {
+          "end": 29,
+          "id": "1833905196847792128",
+          "start": 13,
+          "username": "3ePZI6qaeK51272"
+        },
+        {
+          "end": 46,
+          "id": "2002781493933047808",
+          "start": 30,
+          "username": "mOS0klZMbk63970"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130534223123816929",
+    "in_reply_to_user_id": "1884639880954949632",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130476593428734056",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ShuoLi83573 @3ePZI6qaeK51272 @mOS0klZMbk63970 神金吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2061329105266831360",
+        "conversation_id": "2129894309633917097",
+        "created_at": "2026-12-09T05:25:16.000Z",
+        "display_text_range": [
+          47,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T06:25:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130534223123816929"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1884639880954949632",
+              "start": 0,
+              "username": "ShuoLi83573"
+            },
+            {
+              "end": 29,
+              "id": "1833905196847792128",
+              "start": 13,
+              "username": "3ePZI6qaeK51272"
+            },
+            {
+              "end": 46,
+              "id": "2002781493933047808",
+              "start": 30,
+              "username": "mOS0klZMbk63970"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130534223123816929",
+        "in_reply_to_user_id": "1884639880954949632",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130476593428734056",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ShuoLi83573 @3ePZI6qaeK51272 @mOS0klZMbk63970 神金吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1884639880954949632",
+        "conversation_id": "2129894309633917097",
+        "created_at": "2026-12-09T01:36:16.000Z",
+        "display_text_range": [
+          45,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T02:36:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130476593428734056"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1833905196847792128",
+              "start": 0,
+              "username": "3ePZI6qaeK51272"
+            },
+            {
+              "end": 33,
+              "id": "2002781493933047808",
+              "start": 17,
+              "username": "mOS0klZMbk63970"
+            },
+            {
+              "end": 44,
+              "id": "2061329105266831360",
+              "start": 34,
+              "username": "yangion73"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130476593428734056",
+        "in_reply_to_user_id": "1833905196847792128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129901542698627393",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@3ePZI6qaeK51272 @mOS0klZMbk63970 @yangion73 别人去哪里关你屁事，臭傻逼"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-01T06:09:24.000Z",
+        "description": "MTF 🏳️‍⚧️ | HRT 🍥2026.4.13 \n无证含糖\n出厂日期 2011.5.17 \n|家长党？(存疑) | 休学中 |\n| od💊 | 戒割中 | 双向 | 重焦 | 社恐 |\n回 fo 可私信\n永远的老婆，姐姐，妈妈🥰：@mOS0klZMbk63970",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 134,
+                "start": 118,
+                "username": "mOS0klZMbk63970"
+              }
+            ]
+          }
+        },
+        "id": "2061329105266831360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130534223123816929",
+        "name": "溯音 🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061329105266831360/1780385073",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063942814141214720/JsJbUJSH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 641,
+          "following_count": 352,
+          "like_count": 393,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 594
+        },
+        "url": "",
+        "username": "yangion73",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-29T16:29:18.000Z",
+        "description": "反西方式民主、反女权、反同性恋、反跨性别、无产阶级老英雄、大男子汉主义者、男权主义者、伟大泛共产主义者、主体思想者、支持独裁专政、毛主席的忠诚卫兵、习主席的坚定支持者、为共产主义和全人类解放事业殚精竭虑。导师：弹钢琴、十月烽火。核心主张：凡是敌人反对的就要拥护，不爱党的中国人不配当中国人，对敌对分子实行专政。",
+        "id": "1884639880954949632",
+        "is_identity_verified": false,
+        "location": "北京天安门",
+        "most_recent_tweet_id": "2130487305232408888",
+        "name": "向井野田（爱国互fo🇨🇳☭资产阶级反动派、境外势力严父",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1884639880954949632/1792395234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130475361653989376/NAuhX7Ob_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 158,
+          "following_count": 290,
+          "like_count": 2804,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 358
+        },
+        "url": "",
+        "username": "ShuoLi83573",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-11T16:28:05.000Z",
+        "description": "他人の不幸は蜜の味",
+        "id": "1833905196847792128",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130376466206765341",
+        "name": "Kokomi",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1833905196847792128/1726109628",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1834062659765108738/yatiAQE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 133,
+          "following_count": 660,
+          "like_count": 34988,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 2416
+        },
+        "url": "",
+        "username": "3ePZI6qaeK51272",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-21T16:42:04.000Z",
+        "description": "生产日期：2010.10.28   保质期:?   规格:1.71m/54.1kg \n成分表：MTF🏳️‍⚧️/大证含🍬/已出柜/家暴党/休学中/IP福建QZ/🔪🩸/OD💊/精神稳定(?)/不见证/欢迎互fo喵🥰\n这是我最爱的婆娘喵🩷@yangion73 是本喵永远的女儿 妹妹和老婆哦🥰爱你🩷",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 117,
+                "username": "yangion73"
+              }
+            ]
+          }
+        },
+        "id": "2002781493933047808",
+        "is_identity_verified": false,
+        "location": "🩵🩷🤍🩷🩵",
+        "most_recent_tweet_id": "2130523938308722779",
+        "name": "青茶.🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2128188352482664866",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2002781493933047808/1789842332",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122542857127088128/L52u_MzP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1044,
+          "following_count": 681,
+          "like_count": 2983,
+          "listed_count": 0,
+          "media_count": 54,
+          "tweet_count": 574
+        },
+        "url": "",
+        "username": "mOS0klZMbk63970",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

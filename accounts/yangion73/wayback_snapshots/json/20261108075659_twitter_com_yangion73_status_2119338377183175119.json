@@ -1,0 +1,108 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2061329105266831360",
+    "conversation_id": "2119338377183175119",
+    "created_at": "2026-11-08T07:56:59.000Z",
+    "display_text_range": [
+      0,
+      134
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T08:56:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119338377183175119"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2119338377183175119",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "没想到头一回医闹既然发生在我身上，这医院已经给我关了 4 天了，然后医生还说要一周，不是我就吞个药至于吗，上次被送到这也给我关了 7 天，真不想来，还不如让我直接死了，说要治什么肺炎，我命都不要了我还担心肺吗，提了好几次出院每次都推脱说要观察，令人不得不怀疑是不是骗保"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2061329105266831360",
+        "conversation_id": "2119338377183175119",
+        "created_at": "2026-11-08T07:56:59.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T08:56:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119338377183175119"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119338377183175119",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "没想到头一回医闹既然发生在我身上，这医院已经给我关了 4 天了，然后医生还说要一周，不是我就吞个药至于吗，上次被送到这也给我关了 7 天，真不想来，还不如让我直接死了，说要治什么肺炎，我命都不要了我还担心肺吗，提了好几次出院每次都推脱说要观察，令人不得不怀疑是不是骗保"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-01T06:09:24.000Z",
+        "description": "MTF 🏳️‍⚧️ | HRT 🍥2026.4.13 \n无证含糖\n出厂日期 2011.5.17 \n|家长党？(存疑) | 休学中 |\n| od💊 | 戒割中 | 双向 | 重焦 | 社恐 |\n回 fo 可私信",
+        "id": "2061329105266831360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119338377183175119",
+        "name": "溯音 🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061329105266831360/1780385073",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063942814141214720/JsJbUJSH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 544,
+          "following_count": 333,
+          "like_count": 330,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 532
+        },
+        "url": "",
+        "username": "yangion73",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
